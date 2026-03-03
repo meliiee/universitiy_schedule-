@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8">
+  <title>Orari i Universitetit</title>
+  <script src="script.js"></script>
+</head>
+<body>
+  <h1>Orari i Universitetit</h1>
+
+  <select id="dega" onchange="ngarkoVitet()">
+    <option value="">--zgjidh degen--</option>
+    <option value="Bachelor në Teknologji Informacioni dhe komunikimi">
+      Bachelor në Teknologji Informacioni dhe komunikimi
+    </option>
+    
+  </select>
+
+  <select id="viti" onchange="ngarkoParalelin()">
+    <option value="">--zgjidh vitin--</option>
+  </select>
+
+  <select id="paraleli">
+    <option value="">--zgjidh paralelin--</option>
+  </select>
+
+  <button onclick="afisho()">Afisho</button>
+
+  <div id="rezultati"></div>
+</body>
+</html>

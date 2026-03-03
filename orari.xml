@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="orari.xsl"?>
+
+<OrariUniversitetit>
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla I1 (200 C)" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD3" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla M1 (300 C)" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD3" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="243A" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="114A" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="243A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Aftesi manaxheriale" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="410A" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Aftesi manaxheriale" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="410A" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="219A" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="219A" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="Salla F (108 C)" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="202C" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Analizë Matematike" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="101B" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Analizë Matematike" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="101B" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="301B" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="301B" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="321A" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="321A" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla BT (106 C)" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla BT (106 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="221A" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="221A" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD4" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD6" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="210C" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Anglisht 1" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="202C" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="219A" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="219A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="305C" Ora="19:00-20:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="305C" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla BT (106 C)" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla BT (106 C)" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="201C" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Anglisht 2" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="201C" Ora="19:00-20:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Baza të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD5" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Baza të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD5" Ora="19:00-20:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="221A" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="221A" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla F (108 C)" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="401B" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Baza të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="410A" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Baza të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD2" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="401B" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="401B" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="305C" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Baza të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla BT (106 C)" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="101B" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="101B" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="321A" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="321A" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla M2 (300 C)" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla M2 (300 C)" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD5" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD5" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Teknologji dotNet" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="301B" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Teknologji dotNet" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="301B" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla M1 (300 C)" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla M1 (300 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla M2 (300 C)" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla M2 (300 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Aftesi manaxheriale" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="243A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Sisteme interneti" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD5" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Sisteme interneti" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD5" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Sisteme interneti" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Sisteme interneti" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla M2 (300 C)" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla I1 (200 C)" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla I1 (200 C)" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Aftesi manaxheriale" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="243A" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="305C" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B1" Lenda="Aftesi manaxheriale" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="305C" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Klasa BT" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B2" Lenda="Administrimi dhe siguria e sistemeve" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Klasa BT" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="401B" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="401B" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="B" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Programim e Struktura të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla I1 (200 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="Salla M2 (300 C)" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Analizë Matematike" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="Salla M2 (300 C)" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Programim e Struktura të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD6" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Programim e Struktura të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Hënë" Klasa="KlasaD6" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Analizë Matematike" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Analizë Matematike" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Programim e Struktura të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="Salla I1 (200 C)" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Administrimi dhe siguria e sistemeve" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla I1 (200 C)" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD5" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Bazat e TI" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD5" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla I1 (200 C)" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla I1 (200 C)" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="321A" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Bazat e TI" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="321A" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Fizikë" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="410A" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A" Lenda="Fizikë" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="410A" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="214A" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A1" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="214A" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="321A" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="A2" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="221A" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Fizikë" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="8:00-9:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Fizikë" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD2" Ora="9:00-10:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="314A" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="314A" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla F (108 C)" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Fizikë" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="Salla F (108 C)" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD1" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD1" Ora="19:00-20:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="219A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD6" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="KlasaD6" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="219A" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="321A" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="321A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="214A" Ora="16:00-17:00" />
+  <row Dega="Bachelor neÂ« Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="214A" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Mërkurë" Klasa="KlasaD6" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Grafe dhe alogoritme" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="202C" Ora="12:00-13:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="Salla BT (106 C)" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="343A" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Enjte" Klasa="343A" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="Salla F (108 C)" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Grafe dhe alogoritme" Tipi="seminar" Pedagog="N/A" Dita="E Mërkurë" Klasa="Salla BT (106 C)" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Programim e Struktura të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B" Lenda="Programim e Struktura të dhënash" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B1" Lenda="Programim e Struktura të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="Salla F (108 C)" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="1" Paraleli="B2" Lenda="Programim e Struktura të dhënash" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="Salla F (108 C)" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Programim i orjentuar objekt" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD2" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A" Lenda="Programim i orjentuar objekt" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD2" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A1" Lenda="Programim i orjentuar objekt" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="219A" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="A2" Lenda="Programim i orjentuar objekt" Tipi="seminar" Pedagog="N/A" Dita="E Martë" Klasa="201C" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Programim i orjentuar objekt" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B" Lenda="Programim i orjentuar objekt" Tipi="leksion" Pedagog="N/A" Dita="E Premte" Klasa="KlasaD1" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B1" Lenda="Programim i orjentuar objekt" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="Salla BT (106 C)" Ora="18:00-19:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="2" Paraleli="B2" Lenda="Programim i orjentuar objekt" Tipi="seminar" Pedagog="N/A" Dita="E Hënë" Klasa="201C" Ora="17:00-18:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Sisteme interneti" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD2" Ora="10:00-11:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Sisteme interneti" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="KlasaD2" Ora="11:00-12:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Sisteme interneti" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="201C" Ora="13:00-14:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Sisteme interneti" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="202C" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Teknologji dotNet" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="410A" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A" Lenda="Teknologji dotNet" Tipi="leksion" Pedagog="N/A" Dita="E Martë" Klasa="410A" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="201C" Ora="14:00-15:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A1" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="201C" Ora="15:00-16:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="201C" Ora="16:00-17:00" />
+  <row Dega="Bachelor në Teknologji Informacioni dhe komunikimi" Viti="3" Paraleli="A2" Lenda="Teknologji dotNet" Tipi="seminar" Pedagog="N/A" Dita="E Premte" Klasa="201C" Ora="17:00-18:00" />
+</OrariUniversitetit>
